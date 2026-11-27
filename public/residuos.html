@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resíduos - HackCycle</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♻️</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO COM LOGO E MENU -->
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a href="/index.html" class="logo">
+        <span class="logo-icone">♻️</span>
+        <span class="logo-texto">HackCycle</span>
+      </a>
+
+      <button class="menu-botao" id="menuBotao" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+      <nav class="menu" id="menu">
+        <a href="/index.html">Início</a>
+        <a href="/residuos.html" class="ativo">Resíduos</a>
+        <a href="/pontos-coleta.html">Pontos de coleta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- TOPO DA PÁGINA COM BUSCA -->
+    <section class="pagina-topo">
+      <div class="container">
+        <h1>Consulta de resíduos</h1>
+        <p>Pesquise um material e descubra como descartá-lo corretamente.</p>
+
+        <form class="busca" id="formBuscaResiduos">
+          <input
+            type="text"
+            id="campoBusca"
+            class="campo"
+            placeholder="Ex.: garrafa, pilha, papelão..."
+            aria-label="Pesquisar resíduo pelo nome"
+          >
+          <button type="submit" class="botao botao-verde">Pesquisar</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- LISTA DE RESÍDUOS -->
+    <section class="secao">
+      <div class="container">
+        <p class="mensagem" id="mensagemResiduos"></p>
+        <div class="grade" id="listaResiduos"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="container">
+      <p><strong>HackCycle</strong> - Projeto acadêmico do curso de Bacharelado em Ciência da Computação.</p>
+      <p class="rodape-aviso">Os pontos de coleta exibidos são dados fictícios de exemplo, usados para testes.</p>
+      <p class="rodape-aviso">&copy; <span id="ano"></span> HackCycle</p>
+    </div>
+  </footer>
+
+  <!-- JANELA COM AS ORIENTAÇÕES DE DESCARTE -->
+  <dialog id="modalResiduo" class="modal">
+    <div class="modal-conteudo" id="modalConteudo"></div>
+    <button type="button" class="botao botao-verde modal-fechar" id="modalFechar">Fechar</button>
+  </dialog>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>

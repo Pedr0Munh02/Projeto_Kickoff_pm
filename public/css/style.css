@@ -1,0 +1,590 @@
+/* =========================================================
+   HACKCYCLE - ESTILO GERAL
+   ========================================================= */
+
+/* Cores e medidas usadas no projeto (variáveis) */
+:root {
+  --verde-escuro: #1b5e20;
+  --verde: #2e7d32;
+  --verde-medio: #66bb6a;
+  --verde-claro: #e8f5e9;
+  --texto: #37474f;
+  --cinza-claro: #f5f7f6;
+  --branco: #ffffff;
+  --sombra: 0 4px 14px rgba(0, 0, 0, 0.08);
+  --raio: 14px;
+}
+
+/* Reinicia margens e deixa o cálculo de tamanhos mais simples */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  color: var(--texto);
+  background: var(--branco);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Centraliza o conteúdo e limita a largura */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- CABEÇALHO E MENU ---------- */
+.cabecalho {
+  background: var(--branco);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.cabecalho-conteudo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--verde);
+}
+
+.logo-icone {
+  font-size: 1.6rem;
+}
+
+.menu {
+  display: flex;
+  gap: 8px;
+}
+
+.menu a {
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+}
+
+.menu a:hover {
+  background: var(--verde-claro);
+  color: var(--verde);
+}
+
+.menu a.ativo {
+  background: var(--verde);
+  color: var(--branco);
+}
+
+/* Botão do menu (aparece só no celular) */
+.menu-botao {
+  display: none;
+  background: var(--verde-claro);
+  color: var(--verde);
+  border: none;
+  border-radius: 10px;
+  font-size: 1.4rem;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+
+/* ---------- BOTÕES ---------- */
+.botao {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s, color 0.2s;
+}
+
+.botao:hover {
+  transform: translateY(-2px);
+}
+
+.botao-principal {
+  background: var(--branco);
+  color: var(--verde);
+}
+
+.botao-secundario {
+  background: transparent;
+  color: var(--branco);
+  border-color: var(--branco);
+}
+
+.botao-secundario:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ---------- APRESENTAÇÃO (HERO) ---------- */
+.hero {
+  background: linear-gradient(135deg, var(--verde-escuro), var(--verde-medio));
+  color: var(--branco);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero-conteudo {
+  animation: aparecer 0.8s ease both;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  max-width: 640px;
+  margin: 0 auto 28px;
+  font-size: 1.1rem;
+}
+
+.hero-botoes {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ---------- SEÇÕES ---------- */
+.secao {
+  padding: 64px 0;
+}
+
+.secao-clara {
+  background: var(--cinza-claro);
+}
+
+.secao-titulo {
+  text-align: center;
+  font-size: 1.9rem;
+  color: var(--verde-escuro);
+  margin-bottom: 8px;
+}
+
+.secao-subtitulo {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto 36px;
+}
+
+/* ---------- CARDS ---------- */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.grade-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.card {
+  background: var(--branco);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  padding: 28px 24px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  background: var(--verde-claro);
+  border-radius: 50%;
+  font-size: 1.7rem;
+  margin-bottom: 14px;
+}
+
+.card h3 {
+  color: var(--verde-escuro);
+  margin-bottom: 8px;
+}
+
+.card-atalho {
+  display: block;
+}
+
+.card-link {
+  display: inline-block;
+  margin-top: 14px;
+  font-weight: 700;
+  color: var(--verde);
+}
+
+/* ---------- RODAPÉ ---------- */
+.rodape {
+  background: var(--verde-escuro);
+  color: var(--branco);
+  text-align: center;
+  padding: 28px 0;
+}
+
+.rodape-aviso {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+/* ---------- ANIMAÇÃO DISCRETA ---------- */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- RESPONSIVIDADE (TELAS PEQUENAS) ---------- */
+@media (max-width: 800px) {
+  .grade,
+  .grade-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 56px 0;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .menu-botao {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding-bottom: 14px;
+  }
+
+  .menu.aberto {
+    display: flex;
+  }
+}
+
+/* =========================================================
+   ETAPA 8 - PÁGINA DE RESÍDUOS
+   ========================================================= */
+
+/* ---------- TOPO DAS PÁGINAS INTERNAS ---------- */
+.pagina-topo {
+  background: var(--verde-claro);
+  padding: 40px 0;
+  text-align: center;
+}
+
+.pagina-topo h1 {
+  color: var(--verde-escuro);
+  font-size: 2rem;
+  margin-bottom: 6px;
+}
+
+/* ---------- BARRA DE PESQUISA ---------- */
+.busca {
+  display: flex;
+  gap: 10px;
+  max-width: 560px;
+  margin: 24px auto 0;
+}
+
+.campo {
+  flex: 1;
+  padding: 12px 18px;
+  border: 2px solid #cfd8dc;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: var(--branco);
+  color: var(--texto);
+}
+
+.campo:focus {
+  outline: none;
+  border-color: var(--verde-medio);
+}
+
+/* Botões do tipo <button> usam a mesma fonte do site */
+button.botao {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.botao-verde {
+  background: var(--verde);
+  color: var(--branco);
+}
+
+.botao-verde:hover {
+  background: var(--verde-escuro);
+}
+
+/* ---------- MENSAGENS (carregando, sem resultados, erro) ---------- */
+.mensagem {
+  text-align: center;
+  color: #607d8b;
+}
+
+.mensagem:empty {
+  display: none;
+}
+
+/* ---------- CARD DE RESÍDUO ---------- */
+.card-residuo {
+  display: flex;
+  flex-direction: column;
+}
+
+.badge {
+  align-self: flex-start;
+  background: var(--verde-claro);
+  color: var(--verde-escuro);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 3px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.card-exemplos {
+  font-size: 0.9rem;
+  color: #607d8b;
+  margin: 10px 0 16px;
+}
+
+.card-botao {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 8px 20px;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 800px) {
+  .busca {
+    flex-direction: column;
+  }
+}
+
+/* =========================================================
+   ETAPA 9 - JANELA DE ORIENTAÇÕES DE DESCARTE
+   ========================================================= */
+
+.modal {
+  border: none;
+  border-radius: var(--raio);
+  padding: 0;
+  width: min(640px, 92vw);
+  max-height: 88vh;
+  margin: auto;
+  overflow: hidden;
+  color: var(--texto);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+.modal[open] {
+  display: flex;
+  flex-direction: column;
+  animation: aparecer 0.3s ease both;
+}
+
+.modal::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.modal-conteudo {
+  padding: 28px 26px 12px;
+  overflow-y: auto;
+}
+
+.modal-conteudo h2 {
+  color: var(--verde-escuro);
+  margin-bottom: 6px;
+}
+
+.modal-bloco {
+  background: var(--cinza-claro);
+  border-left: 4px solid var(--verde-medio);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-top: 16px;
+}
+
+.modal-bloco h3 {
+  color: var(--verde-escuro);
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.modal-bloco-alerta {
+  background: #fffde7;
+  border-left-color: #f9a825;
+}
+
+.modal-pontos {
+  list-style: none;
+}
+
+.modal-pontos li {
+  padding: 8px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.modal-pontos li:last-child {
+  border-bottom: none;
+}
+
+.modal-aviso {
+  font-size: 0.85rem;
+  color: #607d8b;
+  margin-top: 8px;
+}
+
+.modal-fechar {
+  align-self: flex-end;
+  margin: 12px 26px 22px;
+}
+
+/* =========================================================
+   ETAPA 10 - PÁGINA DE PONTOS DE COLETA
+   ========================================================= */
+
+.ponto-local {
+  color: var(--verde);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.aceitos-titulo {
+  margin-top: 12px;
+  margin-bottom: 8px;
+}
+
+.aceitos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.aceitos .badge {
+  margin-bottom: 0;
+}
+
+/* =========================================================
+   ETAPA 11 - FILTROS DOS PONTOS DE COLETA
+   ========================================================= */
+
+.filtros {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: 14px;
+  align-items: end;
+  max-width: 900px;
+  margin: 24px auto 0;
+  text-align: left;
+}
+
+.filtro label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--verde-escuro);
+  margin-bottom: 4px;
+}
+
+.filtros .campo {
+  width: 100%;
+}
+
+.filtros-botoes {
+  display: flex;
+  gap: 10px;
+}
+
+.botao-contorno {
+  background: var(--branco);
+  color: var(--verde);
+  border-color: var(--verde);
+}
+
+.botao-contorno:hover {
+  background: var(--verde-claro);
+}
+
+@media (max-width: 800px) {
+  .filtros {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
+   ETAPA 12 - LINK DA JANELA PARA OS PONTOS DE COLETA
+   ========================================================= */
+
+.modal-link {
+  margin-top: 10px;
+  font-weight: 700;
+}
+
+.modal-link a {
+  color: var(--verde);
+}
+
+.modal-link a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================================
+   ETAPA 14 - ACESSIBILIDADE
+   ========================================================= */
+
+/* Contorno visível ao navegar pelo teclado (tecla Tab) */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--verde-medio);
+  outline-offset: 3px;
+}
+
+/* Respeita quem configurou o sistema para reduzir animações */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

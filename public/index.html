@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HackCycle - Reciclagem e Sustentabilidade</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♻️</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO COM LOGO E MENU -->
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a href="/index.html" class="logo">
+        <span class="logo-icone">♻️</span>
+        <span class="logo-texto">HackCycle</span>
+      </a>
+
+      <button class="menu-botao" id="menuBotao" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+      <nav class="menu" id="menu">
+        <a href="/index.html" class="ativo">Início</a>
+        <a href="/residuos.html">Resíduos</a>
+        <a href="/pontos-coleta.html">Pontos de coleta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- APRESENTAÇÃO -->
+    <section class="hero">
+      <div class="container hero-conteudo">
+        <h1>Descarte certo, planeta melhor</h1>
+        <p>
+          O HackCycle ajuda você a descobrir como descartar cada tipo de resíduo
+          corretamente e a encontrar locais onde entregar materiais recicláveis.
+        </p>
+        <div class="hero-botoes">
+          <a href="/residuos.html" class="botao botao-principal">Consultar resíduos</a>
+          <a href="/pontos-coleta.html" class="botao botao-secundario">Ver pontos de coleta</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPORTÂNCIA DA RECICLAGEM -->
+    <section class="secao">
+      <div class="container">
+        <h2 class="secao-titulo">Por que reciclar?</h2>
+        <p class="secao-subtitulo">
+          Pequenas atitudes no dia a dia fazem uma grande diferença para o meio ambiente.
+        </p>
+
+        <div class="grade">
+          <article class="card">
+            <div class="card-icone">🗑️</div>
+            <h3>Menos lixo</h3>
+            <p>Reciclar reduz a quantidade de resíduos enviados para aterros e lixões.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icone">🌳</div>
+            <h3>Menos recursos usados</h3>
+            <p>Materiais reaproveitados diminuem a necessidade de extrair novas matérias-primas da natureza.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icone">🤝</div>
+            <h3>Benefício para todos</h3>
+            <p>A reciclagem gera renda para cooperativas e contribui para cidades mais limpas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATALHOS -->
+    <section class="secao secao-clara">
+      <div class="container">
+        <h2 class="secao-titulo">Comece por aqui</h2>
+
+        <div class="grade grade-2">
+          <a href="/residuos.html" class="card card-atalho">
+            <div class="card-icone">🔎</div>
+            <h3>Consultar resíduos</h3>
+            <p>Pesquise um material e veja como separar, preparar e descartar corretamente.</p>
+            <span class="card-link">Acessar →</span>
+          </a>
+
+          <a href="/pontos-coleta.html" class="card card-atalho">
+            <div class="card-icone">📍</div>
+            <h3>Pontos de coleta</h3>
+            <p>Encontre locais para entregar materiais, filtrando por cidade, bairro ou tipo de resíduo.</p>
+            <span class="card-link">Acessar →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="container">
+      <p><strong>HackCycle</strong> - Projeto acadêmico do curso de Bacharelado em Ciência da Computação.</p>
+      <p class="rodape-aviso">Os pontos de coleta exibidos são dados fictícios de exemplo, usados para testes.</p>
+      <p class="rodape-aviso">&copy; <span id="ano"></span> HackCycle</p>
+    </div>
+  </footer>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>

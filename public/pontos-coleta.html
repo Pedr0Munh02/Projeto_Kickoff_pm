@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pontos de coleta - HackCycle</title>
+   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♻️</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO COM LOGO E MENU -->
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a href="/index.html" class="logo">
+        <span class="logo-icone">♻️</span>
+        <span class="logo-texto">HackCycle</span>
+      </a>
+
+      <button class="menu-botao" id="menuBotao" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+      <nav class="menu" id="menu">
+        <a href="/index.html">Início</a>
+        <a href="/residuos.html">Resíduos</a>
+        <a href="/pontos-coleta.html" class="ativo">Pontos de coleta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- TOPO DA PÁGINA -->
+    <section class="pagina-topo">
+      <div class="container">
+        <h1>Pontos de coleta</h1>
+        <p>Encontre locais para entregar materiais recicláveis.</p>
+               <p class="modal-aviso">Os pontos exibidos são dados fictícios de exemplo, usados para testes.</p>
+
+        <form class="filtros" id="formFiltrosPontos">
+          <div class="filtro">
+            <label for="filtroResiduo">Tipo de resíduo</label>
+            <select id="filtroResiduo" class="campo">
+              <option value="">Todos</option>
+            </select>
+          </div>
+
+          <div class="filtro">
+            <label for="filtroCidade">Cidade</label>
+            <input type="text" id="filtroCidade" class="campo" placeholder="Ex.: Curitiba">
+          </div>
+
+          <div class="filtro">
+            <label for="filtroBairro">Bairro</label>
+            <input type="text" id="filtroBairro" class="campo" placeholder="Ex.: Centro">
+          </div>
+
+          <div class="filtros-botoes">
+            <button type="submit" class="botao botao-verde">Filtrar</button>
+            <button type="button" class="botao botao-contorno" id="botaoLimpar">Limpar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- LISTA DE PONTOS -->
+    <section class="secao">
+      <div class="container">
+        <p class="mensagem" id="mensagemPontos"></p>
+        <div class="grade" id="listaPontos"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="container">
+      <p><strong>HackCycle</strong> - Projeto acadêmico do curso de Bacharelado em Ciência da Computação.</p>
+      <p class="rodape-aviso">Os pontos de coleta exibidos são dados fictícios de exemplo, usados para testes.</p>
+      <p class="rodape-aviso">&copy; <span id="ano"></span> HackCycle</p>
+    </div>
+  </footer>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
